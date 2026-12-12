@@ -69,7 +69,7 @@ nav.main a{padding:9px 13px;border-radius:8px;font:600 14px var(--f-display);col
 nav.main a:hover{color:var(--brand-ink);background:var(--sunk)}
 .top .btn{min-height:42px;padding:0 18px;font-size:14px}
 nav.main a{white-space:nowrap}
-@media (max-width:1100px){nav.main{display:none}.top .btn{margin-left:auto}}
+@media (max-width:1100px){nav.main{display:none}.menu-btn{margin-left:auto}}
 @media (max-width:420px){.brand small{display:none}.brand b{font-size:19px}}
 
 /* hero */
@@ -367,7 +367,7 @@ nav.main a.cur{color:var(--brand-ink);background:var(--sunk)}
 .menu-btn[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
 @media (max-width:1240px){
 .menu-btn{display:inline-flex}
-.top .btn{margin-left:auto}
+.menu-btn{margin-left:auto}
 nav.main{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;margin:0;padding:10px 20px 18px;background:var(--surface);border-bottom:3px solid var(--orange);box-shadow:0 18px 30px rgba(12,29,62,.18);max-height:calc(100vh - 80px);overflow-y:auto}
 .top.open nav.main{display:flex}
 nav.main>a,nav.main .dd>a{display:block;padding:14px 8px;font-size:16px;border-bottom:1px solid var(--line);border-radius:0;background:transparent}
@@ -389,7 +389,7 @@ nav.main .dd-menu a{padding:12px 8px;font-size:15px;border-bottom:1px solid var(
 <nav class="main" id="mainnav" aria-label="Sections">
 <a href="../">Home</a><a href="#services">Services</a><a href="#lcl">Direct LCL</a><a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#quote">Contact</a>
 </nav>
-<a class="btn navy" href="#quote">Get a freight quote</a><button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mainnav"><span></span></button>
+<button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mainnav"><span></span></button>
 </div>
 </header>
 <main>
