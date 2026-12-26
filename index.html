@@ -75,6 +75,10 @@ nav.main a{white-space:nowrap}.top .btn{white-space:nowrap}
 
 /* hero */
 .hero{background:linear-gradient(165deg,var(--navy) 0%,var(--navy-deep) 100%);color:var(--on-navy);overflow:hidden}
+.hero{position:relative;isolation:isolate}
+.hero .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero .shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(165deg,rgba(20,48,95,.74) 0%,rgba(12,29,62,.66) 55%,rgba(12,29,62,.84) 100%)}
+@media (prefers-reduced-motion:reduce){.hero .bgv{display:none}}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:40px;align-items:center;padding-top:72px;padding-bottom:56px}
 .hero .eyebrow{color:#F6B07A}
 .hero h1{margin-top:18px;font-size:clamp(42px,6vw,78px);line-height:1.02;font-weight:800;letter-spacing:-.03em;color:#fff}
@@ -343,6 +347,8 @@ nav.main .dd-menu a{padding:12px 8px;font-size:15px;border-bottom:1px solid var(
 <main>
 
 <section class="hero" style="padding:0">
+<video class="bgv" autoplay muted loop playsinline preload="auto" poster="assets/hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="assets/hero.mp4" type="video/mp4"></video>
+<div class="shade" aria-hidden="true"></div>
 <div class="wrap">
 <div>
 <div class="eyebrow">CityCube General Trading FZ LLC · UAE</div>
