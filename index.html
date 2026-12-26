@@ -347,7 +347,7 @@ nav.main .dd-menu a{padding:12px 8px;font-size:15px;border-bottom:1px solid var(
 <main>
 
 <section class="hero" style="padding:0">
-<video class="bgv" autoplay muted loop playsinline preload="auto" poster="assets/hero-poster.jpg" aria-hidden="true" tabindex="-1"><source src="assets/hero.mp4" type="video/mp4"></video>
+<video class="bgv" autoplay muted loop playsinline preload="auto" data-pm="assets/hero-poster-mobile.jpg" poster="assets/hero-poster.jpg" aria-hidden="true" tabindex="-1"><source media="(max-width:700px)" src="assets/hero-mobile.mp4" type="video/mp4"><source src="assets/hero.mp4" type="video/mp4"></video>
 <div class="shade" aria-hidden="true"></div>
 <div class="wrap">
 <div>
@@ -812,6 +812,13 @@ function set(o){h.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'t
 b.addEventListener('click',function(){set(!h.classList.contains('open'))});
 h.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){set(false)})});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+})();
+</script>
+<script>
+(function(){var v=document.querySelector('video.bgv');if(!v)return;
+var c=navigator.connection||{};
+if(c.saveData||/(^|-)2g$/.test(c.effectiveType||'')){v.remove();return}
+if(window.matchMedia('(max-width:700px)').matches){v.setAttribute('poster',v.dataset.pm)}
 })();
 </script>
 </body>
